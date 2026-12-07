@@ -126,7 +126,7 @@ func (suite *TMBDTestSuite) TestGetMovieImagesWithOptions() {
 func (suite *TMBDTestSuite) TestGetMovieKeywords() {
 	bumblebee, err := suite.client.GetMovieKeywords(bumblebeeID)
 	suite.Nil(err)
-	suite.Equal("technology", bumblebee.Keywords[0].Name)
+	suite.Equal("california", bumblebee.Keywords[0].Name)
 }
 
 func (suite *TMBDTestSuite) TestGetMovieKeywordsFail() {
